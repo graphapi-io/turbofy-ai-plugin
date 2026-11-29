@@ -27,6 +27,7 @@ block-types/<Name>/
 
 Rules:
 
+- A block type's `name` in `record.ts` must equal its directory name under `block-types/` and use only letters, digits, dot, dash or underscore (for example `ShiftSheetHero`). `app_push` finds the sources by that name and rejects other characters. Put display text such as a brand name in `localizations`, never in `name`.
 - Do not import `record.ts` from runtime source.
 - Runtime files may import siblings, platform modules, installed dependencies, and `@/shared/<Name>` exports. Do not import another block type or unrelated app declarations. See [shared utilities and state](references/shared-modules.md) for reusable code and Zustand stores.
 - Runtime sources are `.ts`, `.tsx`, `.js`, `.jsx`, and `.json`. Stylesheets are forbidden; see [Styling](#styling--mandatory).
